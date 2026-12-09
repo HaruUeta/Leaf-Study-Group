@@ -2,18 +2,30 @@
 
 # 葉っぱ勉強会
 
-葉に当たった光が、どのように炭素固定に使われるのか。全7回で光合成の基礎を整理し、野外で測った葉のデータを解釈するところまで学びます。
+この勉強会は、
+
+・光合成に関する基礎知識を整理し, 正確にする
+・MultispeQの使い方を習得し, 得られるデータを正しく解釈できるようにする
+
+この２つを目標とした勉強会です。
+
+
 
 ## 第1回の教材
 
-| 講義に参加する | 図と本文を読み返す | 小休止で復習する |
+| 講義に参加する | 図と本文を読み返す | クイズで復習する |
 | --- | --- | --- |
 | [講義スライド・50ページ](sessions/01-photosynthesis/slides.pdf) | [スライドに沿った講義ノート](sessions/01-photosynthesis/notes.md) | [4択クイズ・6問](sessions/01-photosynthesis/quiz/quiz.pdf) |
 | [第1回の進行と教材一覧](sessions/01-photosynthesis/README.md) | [参考図書の読み方](sessions/01-photosynthesis/reading/README.md) · [配付抜粋](sessions/01-photosynthesis/reading/chapter-01.pdf) | [Kahoot素材・司会者用解説](sessions/01-photosynthesis/quiz/README.md) |
 
+## 第X回の教材
+| 講義に参加する | 図と本文を読み返す | クイズで復習する |
+| --- | --- | --- |
+
+
 ## 全7回の予定
 
-第1回の講義スライド（PDF p.4）に基づく予定です。
+今の所の予定です。
 
 | 回 | テーマ | 教材 |
 | --- | --- | --- |
