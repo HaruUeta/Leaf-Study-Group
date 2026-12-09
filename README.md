@@ -1,1 +1,26 @@
-# Leaf-Study-Group
+![葉っぱ勉強会｜光合成・呼吸と葉形質](assets/cover.png)
+
+# 葉っぱ勉強会
+
+葉に当たった光が、どのように炭素固定に使われるのか。全7回で光合成の基礎を整理し、野外で測った葉のデータを解釈するところまで学びます。
+
+## 第1回の教材
+
+| 講義に参加する | 図と本文を読み返す | 小休止で復習する |
+| --- | --- | --- |
+| [講義スライド・50ページ](sessions/01-photosynthesis/slides.pdf) | [スライドに沿った講義ノート](sessions/01-photosynthesis/notes.md) | [4択クイズ・6問](sessions/01-photosynthesis/quiz/quiz.pdf) |
+| [第1回の進行と教材一覧](sessions/01-photosynthesis/README.md) | [参考図書の読み方](sessions/01-photosynthesis/reading/README.md) · [配付抜粋](sessions/01-photosynthesis/reading/chapter-01.pdf) | [Kahoot素材・司会者用解説](sessions/01-photosynthesis/quiz/README.md) |
+
+## 全7回の予定
+
+第1回の講義スライド（PDF p.4）に基づく予定です。
+
+| 回 | テーマ | 教材 |
+| --- | --- | --- |
+| 01 | 光合成の基礎・チラコイド反応 | [教材を開く](sessions/01-photosynthesis/README.md) |
+| 02 | カルビン・ベンソン回路、CO₂の取り込み | [準備中](sessions/02/README.md) |
+| 03 | C₄光合成、CAM光合成（暗呼吸も候補） | [準備中](sessions/03/README.md) |
+| 04 | MultispeQの使い方と仕組み | [準備中](sessions/04/README.md) |
+| 05 | クロロフィル蛍光とは何か | [準備中](sessions/05/README.md) |
+| 06 | クロロフィル蛍光から何がわかるか（SPADや電子伝達速度など） | [準備中](sessions/06/README.md) |
+| 07 | 未定 | [準備中](sessions/07/README.md) |
