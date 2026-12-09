@@ -26,8 +26,7 @@
 
 | 講義に参加する | 図と本文を読み返す | クイズで復習する |
 | --- | --- | --- |
-| [講義スライド・50ページ](sessions/01-photosynthesis/slides.pdf) | [スライドに沿った講義ノート](sessions/01-photosynthesis/notes.md) | [4択クイズ・6問](sessions/01-photosynthesis/quiz/quiz.pdf) |
-| [第1回の進行と教材一覧](sessions/01-photosynthesis/README.md) | [参考図書の読み方](sessions/01-photosynthesis/reading/README.md) · [配付抜粋](sessions/01-photosynthesis/reading/chapter-01.pdf) | [Kahoot素材・司会者用解説](sessions/01-photosynthesis/quiz/README.md) |
+| [スライド資料](sessions/01-photosynthesis/slides.pdf) | [講義ノート](sessions/01-photosynthesis/notes.md) | [復讐クイズ・解説](sessions/01-photosynthesis/quiz/quiz.pdf) |
 <br>
 <br>
 
