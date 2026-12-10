@@ -32,7 +32,7 @@ MultispeQの使い方を習得し、得られるデータを正しく解釈で�
 
 | 講義に参加する | 図と本文を読み返す | クイズで復習する |
 | --- | --- | --- |
-| [スライド資料](sessions/01-photosynthesis/slides.pdf) | [講義ノート](sessions/01-photosynthesis/notes.md) | [復讐クイズ・解説](sessions/01-photosynthesis/quiz/quiz.pdf) |
+| [スライド資料](講義ごとの資料/第1回/スライド.pdf) | [講義ノート](講義ごとの資料/第1回/講義ノート.md) | [復讐クイズ・解説](講義ごとの資料/第1回/復習クイズ.md) |
 <br>
 <br>
 
