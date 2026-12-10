@@ -1,4 +1,5 @@
-![葉っぱ勉強会｜光合成・呼吸と葉形質](tools/cover.png)
+<img width="1440" height="390" alt="cover" src="https://github.com/user-attachments/assets/c7e80468-2400-4928-9227-338bd5b2ea84" />
+
 
 # 葉っぱ勉強会
 
