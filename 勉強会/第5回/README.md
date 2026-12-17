@@ -1,4 +1,4 @@
-# 第5回　クロロフィル蛍光とは何か
+# 第5回　クロロフィル蛍光とは何か / Session 5: What is Chlorophyll Fluorescence?
 
 | 講義に参加する<br>Attend the lecture | 講義の内容を振り返る<br>Review the lecture content | 復習する<br>Review & Practice |
 | --- | --- | --- |
