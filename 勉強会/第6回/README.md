@@ -1,4 +1,4 @@
-# 第6回　クロロフィル蛍光から何がわかるか
+# 第6回　クロロフィル蛍光から何がわかるか / Session 6: What Chlorophyll Fluorescence Reveals
 
 | 講義に参加する<br>Attend the lecture | 講義の内容を振り返る<br>Review the lecture content | 復習する<br>Review & Practice |
 | --- | --- | --- |
