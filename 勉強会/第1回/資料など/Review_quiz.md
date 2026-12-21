@@ -20,7 +20,8 @@
 
 **Answer 2. Lumen**
 
-<img width="942" height="311" alt="スクリーンショット 2026-12-21 17 02 56" src="https://github.com/user-attachments/assets/7220609f-aef9-4389-8799-137a96e368f4" />
+<img width="778" height="381" alt="スクリーンショット 2026-12-21 17 08 44" src="https://github.com/user-attachments/assets/ea4b6552-c589-4bd2-8a65-eb2200079343" />
+
 
 
 A thylakoid is a flattened sac enclosed by a membrane. The space inside the sac is called the **lumen**. Moving from the inside of the sac outward, you pass through the **lumen → thylakoid membrane → stroma**.
