@@ -18,7 +18,7 @@
 <br>
 <br>
 
-**Answer 2. Lumen**
+**Answer 1. Lumen**
 
 <img width="942" height="311" alt="スクリーンショット 2026-12-21 17 02 56" src="https://github.com/user-attachments/assets/7047d408-b394-41b5-8c34-a6389c2d79a7" />
 
@@ -49,7 +49,7 @@ Stacks of thylakoids are called **grana**. The unstacked regions of the membrane
 <br>
 <br>
 
-**Answer 3. Chlorophyll**
+**Answer 2. Chlorophyll**
 
 **Chlorophyll** is a green pigment that binds to proteins in the photosystems and absorbs light mainly in the blue and red regions of the spectrum. When chlorophyll in the antenna absorbs light, the excitation energy is transferred to the reaction center.
 
@@ -76,7 +76,7 @@ Carotenoids also absorb light, but they typically appear yellow to orange. Plast
 <br>
 <br>
 
-**Answer 1. Reaction center chlorophyll (P680)**
+**Answer 3. Reaction center chlorophyll (P680)**
 
 <img width="377" height="435" alt="スクリーンショット 2026-12-21 17 00 31" src="https://github.com/user-attachments/assets/c29d5999-29f7-487e-b0d1-7f673ad56dfc" />
 
@@ -105,7 +105,7 @@ There are two distinct steps here. First, **excitation energy travels from the a
 <br>
 <br>
 
-**Answer 2. Plastoquinone (PQ)**
+**Answer 4. Plastoquinone (PQ)**
 
 <img width="321" height="369" alt="Electron transfer from the reaction center to plastoquinone" src="https://github.com/user-attachments/assets/c12575c7-c4cc-49e7-8438-4acfa14e34b6" />
 
@@ -137,7 +137,7 @@ PQH₂ leaves photosystem II and moves through the thylakoid membrane, carrying 
 <br>
 <br>
 
-**Answer 1. Water splitting (water oxidation) on the lumen side**
+**Answer 5. Water splitting (water oxidation) on the lumen side**
 
 <img width="321" height="369" alt="Water oxidation by the oxygen-evolving complex of photosystem II" src="https://github.com/user-attachments/assets/0bcbd15c-f939-43db-ae71-bac944bc5fb2" />
 
@@ -167,7 +167,7 @@ The equation shows that the oxygen atoms in the O₂ released during photosynthe
 <br>
 <br>
 
-**Answer 3. The lumen**
+**Answer 6. The lumen**
 
 <img width="920" height="542" alt="How electron transport builds a proton gradient across the thylakoid membrane" src="https://github.com/user-attachments/assets/ba78dfc3-83cc-4d9d-b80a-63a8c5682eae" />
 
