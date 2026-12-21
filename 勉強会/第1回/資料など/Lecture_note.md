@@ -178,7 +178,7 @@ This equation tells us three things. First, when a leaf releases O₂ during pho
 
 ## 6. Electrons and H⁺ take different paths at the cytochrome b₆f complex
 
-<img width="321" height="369" alt="Plastoquinol oxidation at the cytochrome b₆f complex" src="https://github.com/user-attachments/assets/25d9cc56-b053-4409-a547-f8b9054b056f" />
+<img width="501" height="472" alt="スクリーンショット 2026-12-21 17 00 58" src="https://github.com/user-attachments/assets/4e1c9e53-8022-44fe-b4c3-751897d58a77" />
 
 After leaving photosystem II, PQH₂ reaches the [**cytochrome b₆f complex**](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#b6f) (abbreviated to “cytochrome b/f complex” in the slides). When PQH₂ is oxidized at a site facing the lumen, its electrons pass to components of the complex and its H⁺ are released into the lumen.
 
@@ -193,8 +193,6 @@ At photosystem II, PQ takes up H⁺ from the **stroma**. At the b₆f complex, P
 The two electrons from PQH₂ follow separate paths through the complex. One passes through cytochrome f to [**plastocyanin (PC)**](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#pc), a copper-containing protein that moves through the lumen. The other passes through cytochrome b₆ and helps reduce a quinone again at a site facing the stroma. This branching mechanism is called the [**Q cycle**](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#q-cycle).
 
 In this way, the b₆f complex transfers electrons to PC while increasing the difference in H⁺ concentration across the membrane.
-
-<img width="381" height="365" alt="Electron transfer through the cytochrome b₆f complex" src="https://github.com/user-attachments/assets/5b5eae37-33d0-4756-bba0-c0442c6a47af" />
 
 The slide describes the carrier as being in a state where it “wants to pass an electron on to something.” This means the carrier has accepted an electron, is now in its reduced form, and can pass that electron to the next acceptor.
 
