@@ -20,7 +20,8 @@
 
 **Answer 2. Lumen**
 
-<img width="778" height="381" alt="スクリーンショット 2026-12-21 17 08 44" src="https://github.com/user-attachments/assets/ea4b6552-c589-4bd2-8a65-eb2200079343" />
+<img width="778" height="381" alt="スクリーンショット 2026-12-21 17 08 44" src="https://github.com/user-attachments/assets/bf53e741-7f33-4cbd-89f5-1617acb956e3" />
+
 
 
 
