@@ -126,7 +126,8 @@ The table summarizes general trends when comparing sun and shade leaves of the s
 
 ### Excitation and oxidation of P680
 
-<img width="321" height="369" alt="Excitation and oxidation of P680 in photosystem II" src="https://github.com/user-attachments/assets/e176c554-414e-47c6-811a-b1073d7b8daa" />
+<img width="377" height="435" alt="スクリーンショット 2026-12-21 17 00 31" src="https://github.com/user-attachments/assets/0b1c20e3-337e-4d94-8ed5-971ef2d22a1d" />
+
 
 In the slides and these notes, [**P680**](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#p680) refers to the chlorophyll involved in electron donation at the reaction center of photosystem II. The “680” is a spectroscopic designation associated with light at a wavelength of about 680 nm. In a simplified picture of what happens from the arrival of excitation energy at the reaction center through electron donation, we can distinguish three states.
 
