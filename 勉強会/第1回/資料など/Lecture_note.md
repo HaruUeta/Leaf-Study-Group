@@ -200,7 +200,8 @@ The slide describes the carrier as being in a state where it “wants to pass an
 
 ## 7. Photosystem I and NADPH production
 
-<img width="321" height="369" alt="Photosystem I and the reduction of NADP⁺" src="https://github.com/user-attachments/assets/9a5f2161-ce88-46c3-9b01-36c6980c0292" />
+<img width="494" height="516" alt="スクリーンショット 2026-12-21 17 02 07" src="https://github.com/user-attachments/assets/ff2b86c9-1638-4d62-89ac-361fc20417bb" />
+
 
 Electrons from photosystem II reach photosystem I via the cytochrome b₆f complex and PC. This is where light comes into play a second time. For electrons extracted from water to eventually reduce NADP⁺, another input of light energy is needed downstream. This allows the electrons to pass to a carrier with strong reducing power.
 
