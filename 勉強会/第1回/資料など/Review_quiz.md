@@ -34,7 +34,8 @@ Stacks of thylakoids are called **grana**. The unstacked regions of the membrane
 
 ## Question 2. Which green pigment absorbs light in both photosystem I and photosystem II?
 
-<img width="659" height="330" alt="Light absorption in photosystems I and II" src="https://github.com/user-attachments/assets/82135d40-54a1-4bc0-a08e-ccddf7444bf8" />
+<img width="792" height="427" alt="スクリーンショット 2026-12-21 16 57 22" src="https://github.com/user-attachments/assets/2d8ad891-779d-4f73-8a39-eb0cf024ae3a" />
+
 
 1. Plastoquinone
 2. Rubisco
