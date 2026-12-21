@@ -20,7 +20,8 @@
 
 **Answer 2. Lumen**
 
-<img width="750" height="324" alt="Cross section of a chloroplast showing the thylakoids and stroma" src="https://github.com/user-attachments/assets/2ad0caf5-0ad5-469c-969b-8e4609ddf944" />
+<img width="942" height="311" alt="スクリーンショット 2026-12-21 17 02 56" src="https://github.com/user-attachments/assets/7220609f-aef9-4389-8799-137a96e368f4" />
+
 
 A thylakoid is a flattened sac enclosed by a membrane. The space inside the sac is called the **lumen**. Moving from the inside of the sac outward, you pass through the **lumen → thylakoid membrane → stroma**.
 
