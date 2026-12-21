@@ -171,7 +171,8 @@ The equation shows that the oxygen atoms in the O₂ released during photosynthe
 
 **Answer 6. The lumen**
 
-<img width="920" height="542" alt="How electron transport builds a proton gradient across the thylakoid membrane" src="https://github.com/user-attachments/assets/ba78dfc3-83cc-4d9d-b80a-63a8c5682eae" />
+<img width="920" height="553" alt="スクリーンショット 2026-12-21 17 15 51" src="https://github.com/user-attachments/assets/1f835a19-e4dd-43a1-8642-df7a12bdaa0b" />
+
 
 Three processes help make the H⁺ concentration higher in the lumen than in the stroma.
 
