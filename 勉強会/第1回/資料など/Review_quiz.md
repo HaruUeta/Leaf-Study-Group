@@ -62,7 +62,8 @@ Carotenoids also absorb light, but they typically appear yellow to orange. Plast
 
 ## Question 3. When the antenna pigments of photosystem II absorb light, where does the excitation energy ultimately go?
 
-<img width="556" height="514" alt="Excitation energy transfer in photosystem II" src="https://github.com/user-attachments/assets/e000caa0-9951-4cad-baea-28f1a9773c22" />
+<img width="368" height="414" alt="スクリーンショット 2026-12-21 17 10 05" src="https://github.com/user-attachments/assets/f89bed24-56a9-4380-88b4-4c7bba7f2390" />
+
 
 1. Reaction center chlorophyll (P680)
 2. Plastoquinone
@@ -77,7 +78,8 @@ Carotenoids also absorb light, but they typically appear yellow to orange. Plast
 
 **Answer 1. Reaction center chlorophyll (P680)**
 
-<img width="321" height="369" alt="Excitation of P680 in the reaction center of photosystem II" src="https://github.com/user-attachments/assets/c12575c7-c4cc-49e7-8438-4acfa14e34b6" />
+<img width="377" height="435" alt="スクリーンショット 2026-12-21 17 00 31" src="https://github.com/user-attachments/assets/c29d5999-29f7-487e-b0d1-7f673ad56dfc" />
+
 
 When an antenna pigment absorbs light, it enters a higher-energy **excited state**. As the pigment returns to its ground state, a nearby pigment becomes excited. Through a series of such transfers, the excitation energy reaches **P680**, the reaction center chlorophyll of photosystem II.
 
