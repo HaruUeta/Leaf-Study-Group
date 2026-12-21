@@ -14,7 +14,8 @@ In this first session, we’ll follow the reactions along a single thylakoid mem
 
 During [photosynthesis](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#photosynthesis) in plant leaves, carbon from atmospheric carbon dioxide (CO₂) becomes part of organic compounds. This process is called [**carbon fixation**](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#carbon-fixation). From light absorption to the production of sugar precursors, two sets of reactions take place in different parts of the chloroplast. The [**light reactions**](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#light-reactions) use light energy to produce ATP and NADPH. The [**Calvin–Benson cycle**](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#calvin-cycle) incorporates CO₂ into organic compounds and uses ATP and NADPH to produce [triose phosphates](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#triose-phosphate), the building blocks of sugars. Light falling on a leaf supports carbon fixation because the Calvin–Benson cycle uses the ATP and NADPH produced by the light reactions.
 
-<img width="750" height="324" alt="Cross section of a chloroplast showing the thylakoids and stroma" src="https://github.com/user-attachments/assets/d73f995b-85b0-49e8-b510-3002b526ad39" />
+<img width="750" height="324" alt="スクリーンショット 2026-12-21 17 02 56" src="https://github.com/user-attachments/assets/09ca2539-3826-4630-b566-0fee32693cbd" />
+
 
 A cross section of a chloroplast shows two membrane systems. The [**chloroplast envelope**](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#envelope) consists of an outer membrane and an inner membrane and surrounds the entire chloroplast. Inside the envelope are flattened sacs called [**thylakoids**](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#thylakoid). The wall of each sac is the [**thylakoid membrane**](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#thylakoid-membrane), and the space inside is the [**lumen**](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#lumen). The fluid surrounding the thylakoids within the envelope is the [**stroma**](../../%E7%94%A8%E8%AA%9E%E9%9B%86.md#stroma). (This is where the enzymes of the Calvin–Benson cycle are found.)
 
@@ -26,7 +27,8 @@ The stacks of discs in the cross section are called [**grana**](../../%E7%94%A8%
 
 Many proteins in the thylakoid membrane absorb light, transfer electrons, or synthesize ATP. The diagram below arranges four major protein complexes to show what each one does and how electrons and H⁺ move through the system.
 
-<img width="574" height="212" alt="Four major protein complexes in the thylakoid membrane" src="https://github.com/user-attachments/assets/95dab10a-25eb-403e-ac46-e2448e907d48" />
+<img width="574" height="211" alt="スクリーンショット 2026-12-21 16 57 22" src="https://github.com/user-attachments/assets/a2ddf691-ed2f-4ce5-a1d5-66ec942f57ca" />
+
 
 | Complex | Main function | What to follow in the diagram |
 | --- | --- | --- |
