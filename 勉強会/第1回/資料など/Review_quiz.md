@@ -92,7 +92,7 @@ There are two distinct steps here. First, **excitation energy travels from the a
 
 ## Question 4. Which electron carrier receives electrons from the reaction center chlorophyll (P680) via pheophytin and Q<sub>A</sub>?
 
-<img width="556" height="514" alt="Electron transfer from P680 in photosystem II" src="https://github.com/user-attachments/assets/230e7ef3-71aa-4412-8b25-9e1812fd4dbf" />
+<img width="368" height="414" alt="スクリーンショット 2026-12-21 17 12 14" src="https://github.com/user-attachments/assets/2e4f57ca-d9e9-47c2-a8f5-b670bfc5be72" />
 
 1. Plastoquinol
 2. Plastoquinone (PQ)
@@ -107,7 +107,7 @@ There are two distinct steps here. First, **excitation energy travels from the a
 
 **Answer 4. Plastoquinone (PQ)**
 
-<img width="368" height="414" alt="スクリーンショット 2026-12-21 17 12 14" src="https://github.com/user-attachments/assets/2e4f57ca-d9e9-47c2-a8f5-b670bfc5be72" />
+<img width="368" height="414" alt="スクリーンショット 2026-12-21 17 12 38" src="https://github.com/user-attachments/assets/d48956b5-dfab-4f41-b882-af1cc12bf1c8" />
 
 
 An electron leaving the reaction center of photosystem II first passes to **pheophytin**. It then passes through Q<sub>A</sub>, a quinone bound to photosystem II, before reaching **plastoquinone (PQ)** at the Q<sub>B</sub> site.
@@ -125,7 +125,7 @@ PQH₂ leaves photosystem II and moves through the thylakoid membrane, carrying 
 
 ## Question 5. Which reaction produces the oxygen (O₂) released during photosynthesis, and where does it occur?
 
-<img width="368" height="414" alt="スクリーンショット 2026-12-21 17 12 38" src="https://github.com/user-attachments/assets/d48956b5-dfab-4f41-b882-af1cc12bf1c8" />
+
 
 
 1. Water splitting on the lumen side
