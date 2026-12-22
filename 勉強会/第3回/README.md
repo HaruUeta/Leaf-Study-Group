@@ -1,4 +1,4 @@
-# 第3回　C₄光合成とCAM光合成 / Session 3: C₄ & CAM Photosynthesis
+# 第3回　MultispeQの使い方と仕組み / Session3 How to Use MultispeQ & Its Mechanism	
 
 | 講義に参加する<br>Attend the lecture | 講義の内容を振り返る<br>Review the lecture content | 復習する<br>Review & Practice |
 | --- | --- | --- |
