@@ -1,4 +1,4 @@
-# 第2回　カルビン・ベンソン回路、CO₂の取り込み、C₄光合成、CAM光合成 / Calvin-Benson Cycle, CO₂ Uptake, C₄ & CAM Photosynthesis
+# 第2回　カルビン・ベンソン回路、CO₂の取り込み、C₄光合成、CAM光合成 / Session2: Calvin-Benson Cycle, CO₂ Uptake, C₄ & CAM Photosynthesis
 
 | 講義に参加する<br>Attend the lecture | 講義の内容を振り返る<br>Review the lecture content | 復習する<br>Review & Practice |
 | --- | --- | --- |
