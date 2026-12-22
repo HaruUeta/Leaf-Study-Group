@@ -26,11 +26,11 @@ Master how to use MultispeQ and accurately interpret the data obtained.
 | 回 / Session | テーマ / Topic | 教材 / Materials |
 | --- | --- | --- |
 | 01 | 光合成の基礎・チラコイド反応 / Basics of Photosynthesis & Thylakoid Reactions | [講義資料を見る / View Lecture Notes](勉強会/第1回) |
-| 02 | カルビン・ベンソン回路、CO₂の取り込み / Calvin-Benson Cycle & CO₂ Uptake | [講義資料を見る / View Lecture Notes](勉強会/第2回) |
-| 03 | C₄光合成、CAM光合成（暗呼吸も候補） / C₄ & CAM Photosynthesis (Dark Respiration also considered) | [準備中 / Coming Soon](勉強会/第3回) |
-| 04 | MultispeQの使い方と仕組み / How to Use MultispeQ & Its Mechanism | [準備中 / Coming Soon](勉強会/第4回) |
-| 05 | クロロフィル蛍光とは何か / What is Chlorophyll Fluorescence? | [準備中 / Coming Soon](勉強会/第5回) |
-| 06 | クロロフィル蛍光から何がわかるか（SPADや電子伝達速度など） / What Chlorophyll Fluorescence Reveals (SPAD, Electron Transport Rate, etc.) | [準備中 / Coming Soon](勉強会/第6回) |
+| 02 | カルビン・ベンソン回路、CO₂の取り込み、C₄光合成、CAM光合成 / Calvin-Benson Cycle, CO₂ Uptake, C₄ & CAM Photosynthesis | [講義資料を見る / View Lecture Notes](勉強会/第2回) |
+| 03 | MultispeQの使い方と仕組み / How to Use MultispeQ & Its Mechanism | [準備中 / Coming Soon](勉強会/第3回) |
+| 04 | クロロフィル蛍光とは何か / What is Chlorophyll Fluorescence?| [準備中 / Coming Soon](勉強会/第4回) |
+| 05 | クロロフィル蛍光から何がわかるか（SPADや電子伝達速度など） / What Chlorophyll Fluorescence Reveals (SPAD, Electron Transport Rate, etc.) | [準備中 / Coming Soon](勉強会/第5回) |
+| 06 | 未定 / TBD | [準備中 / Coming Soon](勉強会/第6回) |
 | 07 | 未定 / TBD | [準備中 / Coming Soon](勉強会/第7回) |
 
 <br>
