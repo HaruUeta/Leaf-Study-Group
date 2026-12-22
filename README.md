@@ -21,8 +21,6 @@ Master how to use MultispeQ and accurately interpret the data obtained.
 
 ## 各回の内容と資料 / Schedule and Materials
 
-### ※各資料は今回の勉強会においてのみの利用を想定しています。特に参考書のPDFは著作物ですので個人的な利用にとどめてください。 / *Note: All materials are intended for use exclusively within this study group. In particular, PDFs of reference books are copyrighted works; please restrict their use to personal study only.*
-
 | 回 / Session | テーマ / Topic | 教材 / Materials |
 | --- | --- | --- |
 | 01 | 光合成の基礎・チラコイド反応 / Basics of Photosynthesis & Thylakoid Reactions | [講義資料を見る / View Lecture Notes](勉強会/第1回) |
