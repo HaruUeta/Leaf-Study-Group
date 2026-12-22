@@ -1,4 +1,4 @@
-# 第5回　クロロフィル蛍光とは何か / Session 5: What is Chlorophyll Fluorescence?
+# 第5回　クロロフィル蛍光から何がわかるか（SPADや電子伝達速度など） / Session5: What Chlorophyll Fluorescence Reveals (SPAD, Electron Transport Rate, etc.)
 
 | 講義に参加する<br>Attend the lecture | 講義の内容を振り返る<br>Review the lecture content | 復習する<br>Review & Practice |
 | --- | --- | --- |
